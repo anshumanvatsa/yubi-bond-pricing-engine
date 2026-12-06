@@ -1,0 +1,9 @@
+[
+  { "id": "SYN-10Y-SEMI", "settle": "2025-03-12", "maturity": "2035-02-15", "coupon": 0.0710, "freq": 2, "basis": "30/360", "yield": 0.0725 },
+  { "id": "SYN-ZERO-5Y", "settle": "2025-03-12", "maturity": "2030-03-15", "coupon": 0, "freq": 2, "basis": "30/360", "yield": 0.068 },
+  { "id": "SYN-MONTHLY-3Y", "settle": "2025-03-12", "maturity": "2028-03-31", "coupon": 0.092, "freq": 12, "basis": "ACT/365F", "price": 101.35 },
+  { "id": "SYN-QTR-EOM", "settle": "2025-02-27", "maturity": "2031-02-28", "coupon": 0.081, "freq": 4, "basis": "ACT/360", "yield": 0.079 },
+  { "id": "SYN-ANNUAL-ICMA", "settle": "2025-03-12", "maturity": "2040-09-30", "coupon": 0.0675, "freq": 1, "basis": "ACT/ACT", "price": 92.4 },
+  { "id": "SYN-FINAL-PERIOD", "settle": "2025-04-01", "maturity": "2025-06-15", "coupon": 0.06, "freq": 2, "basis": "ACT/ACT", "yield": 0.05 },
+  { "id": "SYN-NEG-YIELD", "settle": "2025-03-12", "maturity": "2032-03-12", "coupon": 0.005, "freq": 1, "basis": "30E/360", "yield": -0.004 }
+]

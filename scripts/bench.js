@@ -1,0 +1,12 @@
+import { runBenchmark } from '../src/index.js';
+const n = Number(process.argv[2] || 1_000_000);
+const r = runBenchmark(n);
+const fmt = (x) => x.toLocaleString('en-US', { maximumFractionDigits: 3 });
+console.log(`Bonds priced        ${fmt(r.n)}`);
+console.log(`Wall time           ${fmt(r.totalMs)} ms`);
+console.log(`Throughput          ${fmt(r.perSecond)} bonds/s`);
+console.log(`Latency per bond    p50 ${fmt(r.p50us)} us   p99 ${fmt(r.p99us)} us   max ${fmt(r.maxus)} us`);
+console.log(`Reference pricer    ${fmt(r.referencePerSecond)} bonds/s  (cash-flow list)  ->  ${fmt(r.speedup)}x speed-up`);
+console.log(`Parity vs reference max |diff| ${r.maxAbsDiff.toExponential(2)} over ${fmt(r.parityBonds)} bonds`);
+console.log(`Determinism         run A ${r.hashA}   run B ${r.hashB}   ${r.deterministic ? 'IDENTICAL' : 'MISMATCH'}`);
+process.exit(r.deterministic ? 0 : 1);

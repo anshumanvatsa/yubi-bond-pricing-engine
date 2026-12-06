@@ -1,0 +1,16 @@
+{
+  "name": "yubi-bond-desk",
+  "version": "1.0.0",
+  "description": "High-precision bond pricing engine and desk UI (Yubi Engineering Campus Challenge, Problem 1)",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node --test tests/",
+    "bench": "node scripts/bench.js",
+    "evaluate": "node scripts/evaluate.js data/sample-bonds.json",
+    "demo": "npm test && npm run evaluate && npm run bench && npm start"
+  }
+}

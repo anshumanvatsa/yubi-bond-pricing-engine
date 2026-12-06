@@ -1,0 +1,9 @@
+node_modules/
+.playwright-cli/
+.impeccable/review/
+public
+.vercel
+
+.vercel
+*.pdf
+.playwright-cli/
